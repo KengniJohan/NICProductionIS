@@ -105,8 +105,8 @@ namespace NICProductionIS
             {
                 dataForm.Id = NicIdToUpdate;
                 nic = nicController.Update(dataForm);
-
-            }
+            
+        }
             NotifyIssue(nic, forCreate);
         }
 

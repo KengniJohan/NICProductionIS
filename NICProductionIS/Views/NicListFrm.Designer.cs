@@ -30,6 +30,10 @@
         {
             this.TitleLbl = new System.Windows.Forms.Label();
             this.DataGridView = new System.Windows.Forms.DataGridView();
+            this.SearchTxtBox = new System.Windows.Forms.TextBox();
+            this.NewBtn = new System.Windows.Forms.Button();
+            this.UpdateBtn = new System.Windows.Forms.Button();
+            this.DeleteBtn = new System.Windows.Forms.Button();
             this.IdDgvTxtBoxCol = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.NamdDgvTxtBoxCol = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.SurnameDgvTxtBoxCol = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -87,6 +91,40 @@
             this.DataGridView.RowTemplate.Height = 24;
             this.DataGridView.Size = new System.Drawing.Size(1552, 465);
             this.DataGridView.TabIndex = 1;
+            // 
+            // SearchTxtBox
+            // 
+            this.SearchTxtBox.Location = new System.Drawing.Point(31, 221);
+            this.SearchTxtBox.Name = "SearchTxtBox";
+            this.SearchTxtBox.Size = new System.Drawing.Size(618, 22);
+            this.SearchTxtBox.TabIndex = 1;
+            // 
+            // NewBtn
+            // 
+            this.NewBtn.Location = new System.Drawing.Point(712, 221);
+            this.NewBtn.Name = "NewBtn";
+            this.NewBtn.Size = new System.Drawing.Size(251, 23);
+            this.NewBtn.TabIndex = 2;
+            this.NewBtn.Text = "Nouveau";
+            this.NewBtn.UseVisualStyleBackColor = true;
+            // 
+            // UpdateBtn
+            // 
+            this.UpdateBtn.Location = new System.Drawing.Point(1030, 221);
+            this.UpdateBtn.Name = "UpdateBtn";
+            this.UpdateBtn.Size = new System.Drawing.Size(251, 23);
+            this.UpdateBtn.TabIndex = 3;
+            this.UpdateBtn.Text = "Modifier";
+            this.UpdateBtn.UseVisualStyleBackColor = true;
+            // 
+            // DeleteBtn
+            // 
+            this.DeleteBtn.Location = new System.Drawing.Point(1332, 220);
+            this.DeleteBtn.Name = "DeleteBtn";
+            this.DeleteBtn.Size = new System.Drawing.Size(251, 23);
+            this.DeleteBtn.TabIndex = 4;
+            this.DeleteBtn.Text = "Supprimer";
+            this.DeleteBtn.UseVisualStyleBackColor = true;
             // 
             // IdDgvTxtBoxCol
             // 
